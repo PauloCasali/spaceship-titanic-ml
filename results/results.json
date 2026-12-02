@@ -1,0 +1,84 @@
+{
+  "Baseline": {
+    "train": 0.5036236027364376,
+    "val_mean": 0.5036235657835443,
+    "val_std": 0.00013988368432727772,
+    "folds": [
+      0.503737780333525,
+      0.503737780333525,
+      0.503737780333525,
+      0.503452243958573,
+      0.503452243958573
+    ],
+    "fit_time_s": 0.07,
+    "submission_file": "submission_baseline.csv"
+  },
+  "Logistic regression": {
+    "train": 0.7758253466809827,
+    "val_mean": 0.7737254258396191,
+    "val_std": 0.010644080612220828,
+    "folds": [
+      0.7912593444508338,
+      0.7590569292696953,
+      0.7757331799884991,
+      0.7750287686996548,
+      0.7675489067894131
+    ],
+    "fit_time_s": 0.09,
+    "submission_file": "submission_logreg.csv",
+    "params": {
+      "model__C": "0.1"
+    }
+  },
+  "Random forest": {
+    "train": 0.8814562369081653,
+    "val_mean": 0.8075455716716153,
+    "val_std": 0.0063713272545947615,
+    "folds": [
+      0.816561242093157,
+      0.8050603795284647,
+      0.8073605520414031,
+      0.8112773302646721,
+      0.7974683544303798
+    ],
+    "fit_time_s": 1.68,
+    "submission_file": "submission_random_forest.csv",
+    "params": {
+      "model__max_depth": "None",
+      "model__min_samples_leaf": "5"
+    }
+  },
+  "Gradient boosting": {
+    "train": 0.8639997750442623,
+    "val_mean": 0.810882277620764,
+    "val_std": 0.006212913296503981,
+    "folds": [
+      0.8108108108108109,
+      0.81196089706728,
+      0.8102357676825762,
+      0.8204833141542003,
+      0.8009205983889528
+    ],
+    "fit_time_s": 0.57,
+    "submission_file": "submission_gradient_boosting.csv",
+    "params": {
+      "model__learning_rate": "0.1",
+      "model__max_depth": "4",
+      "model__max_iter": "200"
+    }
+  },
+  "Voting ensemble": {
+    "train": 0.847923664743998,
+    "val_mean": 0.8085809801672985,
+    "val_std": 0.009025288493861219,
+    "folds": [
+      0.8159861989649224,
+      0.8079355951696378,
+      0.8073605520414031,
+      0.8187571921749137,
+      0.7928653624856157
+    ],
+    "fit_time_s": 2.14,
+    "submission_file": "submission_ensemble.csv"
+  }
+}
